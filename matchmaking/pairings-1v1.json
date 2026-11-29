@@ -54,13 +54,6 @@
       "battles": 2,
       "bots": [
         "Corners 1.0.0",
-        "Target 1.0.0"
-      ]
-    },
-    {
-      "battles": 2,
-      "bots": [
-        "Corners 1.0.0",
         "TrackFire 1.0.0"
       ]
     },
@@ -100,6 +93,6 @@
       ]
     }
   ],
-  "projectionId": "0f6582471c7c3ee11ceae261fccac0af23bf17ee795d7047715a562846bf2df0",
+  "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a",
   "schemaVersion": 1
 }

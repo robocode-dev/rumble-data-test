@@ -1,22 +1,6 @@
 {
   "gameType": "melee",
-  "pairings": [
-    {
-      "battles": 1,
-      "bots": [
-        "Corners 1.0.0",
-        "Crazy 1.0.0",
-        "Orbit 1.0.0",
-        "Retcon 0.2.0",
-        "RumbleOnboardingScout 1.0.0",
-        "RumbleTestScout 1.0.2",
-        "SpinBot 1.0.0",
-        "Target 1.0.0",
-        "TrackFire 1.0.0",
-        "Walls 1.0.0"
-      ]
-    }
-  ],
-  "projectionId": "71b0829b7308691faa5c24537be688e5b636c7db67d366a51b3c24c51aeb8535",
+  "pairings": [],
+  "projectionId": "ac94dcb8e74fc0b01083c21fb327f64437c19a02fa83c0aa2356a308f0eaa6cd",
   "schemaVersion": 1
 }

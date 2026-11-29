@@ -28,10 +28,10 @@
     {
       "bots": [
         "Corners 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 2,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -116,7 +116,7 @@
     {
       "bots": [
         "Crazy 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -196,7 +196,7 @@
     {
       "bots": [
         "Fire 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -268,7 +268,7 @@
     {
       "bots": [
         "Orbit 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -332,7 +332,7 @@
     {
       "bots": [
         "RamFire 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -388,7 +388,7 @@
     {
       "bots": [
         "Retcon 0.2.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -436,7 +436,7 @@
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -476,7 +476,7 @@
     {
       "bots": [
         "RumbleTestScout 1.0.2",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -508,7 +508,7 @@
     {
       "bots": [
         "SpinBot 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -539,7 +539,7 @@
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "TrackFire 1.0.0"
       ],
       "have": 0,
@@ -547,7 +547,7 @@
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "Vector 1.0.0"
       ],
       "have": 0,
@@ -555,7 +555,7 @@
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "Walls 1.0.0"
       ],
       "have": 0,
@@ -586,7 +586,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "0f6582471c7c3ee11ceae261fccac0af23bf17ee795d7047715a562846bf2df0",
+  "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

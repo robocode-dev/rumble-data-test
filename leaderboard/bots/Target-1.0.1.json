@@ -1,0 +1,16 @@
+{
+  "entry": {
+    "aps": 0.0,
+    "battles": 0,
+    "bot": "Target 1.0.1",
+    "epoch": 2,
+    "name": "Target",
+    "owner": "flemming-n-larsen",
+    "pairings": 0,
+    "platform": "JVM",
+    "version": "1.0.1"
+  },
+  "gameType": "melee",
+  "projectionId": "ac94dcb8e74fc0b01083c21fb327f64437c19a02fa83c0aa2356a308f0eaa6cd",
+  "schemaVersion": 1
+}

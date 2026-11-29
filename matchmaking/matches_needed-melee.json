@@ -6,8 +6,8 @@
         "Corners 1.0.0",
         "Crazy 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -22,8 +22,8 @@
         "Corners 1.0.0",
         "Orbit 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -38,48 +38,48 @@
         "Corners 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "RumbleOnboardingScout 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "RumbleTestScout 1.0.2"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Corners 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -94,8 +94,8 @@
         "Corners 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -110,8 +110,8 @@
         "Crazy 1.0.0",
         "Orbit 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -126,48 +126,48 @@
         "Crazy 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
         "RumbleOnboardingScout 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
         "RumbleTestScout 1.0.2"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Crazy 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -182,8 +182,8 @@
         "Crazy 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -236,7 +236,7 @@
     {
       "bots": [
         "Fire 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -278,48 +278,48 @@
         "Orbit 1.0.0",
         "Retcon 0.2.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Orbit 1.0.0",
         "RumbleOnboardingScout 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Orbit 1.0.0",
         "RumbleTestScout 1.0.2"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Orbit 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Orbit 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Orbit 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -334,8 +334,8 @@
         "Orbit 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -372,7 +372,7 @@
     {
       "bots": [
         "RamFire 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -406,40 +406,40 @@
         "Retcon 0.2.0",
         "RumbleOnboardingScout 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Retcon 0.2.0",
         "RumbleTestScout 1.0.2"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Retcon 0.2.0",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Retcon 0.2.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "Retcon 0.2.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -454,40 +454,40 @@
         "Retcon 0.2.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
         "RumbleTestScout 1.0.2"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -502,32 +502,32 @@
         "RumbleOnboardingScout 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleTestScout 1.0.2",
         "SpinBot 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleTestScout 1.0.2",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "RumbleTestScout 1.0.2",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -542,24 +542,24 @@
         "RumbleTestScout 1.0.2",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "SpinBot 1.0.0",
-        "Target 1.0.0"
+        "Target 1.0.1"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
         "SpinBot 1.0.0",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -574,20 +574,20 @@
         "SpinBot 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "TrackFire 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "Vector 1.0.0"
       ],
       "have": 0,
@@ -595,11 +595,11 @@
     },
     {
       "bots": [
-        "Target 1.0.0",
+        "Target 1.0.1",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -614,8 +614,8 @@
         "TrackFire 1.0.0",
         "Walls 1.0.0"
       ],
-      "have": 1,
-      "reason": "under-sampled"
+      "have": 0,
+      "reason": "new-bot"
     },
     {
       "bots": [
@@ -626,7 +626,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "71b0829b7308691faa5c24537be688e5b636c7db67d366a51b3c24c51aeb8535",
+  "projectionId": "ac94dcb8e74fc0b01083c21fb327f64437c19a02fa83c0aa2356a308f0eaa6cd",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }
