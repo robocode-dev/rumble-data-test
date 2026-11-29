@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 600,
+  "arenaWidth": 800,
+  "battleId": "752b8468-31b0-49b5-a4cc-81ffd2ac3f3b",
+  "client": {
+    "id": "flemming-n-larsen-c4b67b7a",
+    "version": "1.4.0"
+  },
+  "completedAt": "2026-11-29T15:25:14.461641900Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "1v1",
+  "participants": [
+    {
+      "bulletDamage": 5132,
+      "bulletKillBonus": 985,
+      "firstPlaces": 31,
+      "isTeam": false,
+      "lastSurvivorBonus": 310,
+      "name": "RumbleOnboardingScout",
+      "ramDamage": 0,
+      "ramKillBonus": 0,
+      "rank": 1,
+      "secondPlaces": 4,
+      "survival": 1550,
+      "thirdPlaces": 0,
+      "totalScore": 7977,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 4639,
+      "bulletKillBonus": 99,
+      "firstPlaces": 4,
+      "isTeam": false,
+      "lastSurvivorBonus": 40,
+      "name": "Corners",
+      "ramDamage": 4,
+      "ramKillBonus": 0,
+      "rank": 2,
+      "secondPlaces": 31,
+      "survival": 200,
+      "thirdPlaces": 0,
+      "totalScore": 4982,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "c8521f3680cd5d2d32ea98460d5cae0a0c9b0db127e9ea0489b031ada605cf59",
+  "rounds": 35,
+  "submittedBy": "flemming-n-larsen"
+}
