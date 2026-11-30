@@ -1,16 +1,22 @@
 {
-  "entry": {
-    "aps": 0.0,
-    "battles": 0,
-    "bot": "RetconTwins 0.2.0",
-    "epoch": 2,
-    "name": "RetconTwins",
-    "owner": "flemming-n-larsen",
-    "pairings": 0,
-    "platform": "JVM",
-    "version": "0.2.0"
+  "bot": "RetconTwins 0.2.0",
+  "gameTypes": {
+    "twinduel": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "RetconTwins 0.2.0",
+        "epoch": 2,
+        "name": "RetconTwins",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "0.2.0"
+      },
+      "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e"
+    }
   },
-  "gameType": "twinduel",
-  "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e",
-  "schemaVersion": 1
+  "name": "RetconTwins",
+  "schemaVersion": 2,
+  "version": "0.2.0"
 }

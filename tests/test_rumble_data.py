@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -14,11 +15,12 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from aggregate import aggregate, aggregate_game_type
 from check_snapshots import changed_manifest_entries
+from common import normalized_catalog_bots
 from compact import compact
 from ingest import ingest
 from publication import publish_current, rollover
 from sync_catalog import sync, synchronized_catalog
-from validate import ValidationError, engine_pin
+from validate import RepositoryError, ValidationError, engine_pin
 
 
 class RumbleDataTests(unittest.TestCase):
@@ -142,6 +144,64 @@ class RumbleDataTests(unittest.TestCase):
     def testArch_successful_receipts_follow_fact_publication(self) -> None:
         workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
         self.assertLess(workflow.index("git push"), workflow.index("gh issue comment"))
+
+    def run_ingest(self, envelope: object) -> subprocess.CompletedProcess:
+        """Run the ingest command as the workflow does and return its exit code and output."""
+        self.write("inbox/envelope.json", envelope)
+        return subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "ingest.py"), "--root", str(self.root), "--account", "alice", "--input", str(self.root / "inbox/envelope.json")],
+            capture_output=True, text=True, check=False,
+        )
+
+    def testRDA001_IntegrationNegative_a_repository_fault_holds_the_batch_and_never_refuses_it(self) -> None:
+        # A refusal stops the contributor's program from sending, so a fault in the repository's own inputs must not give one.
+        self.write("catalog.json", {"schemaVersion": 1, "bots": [
+            {"name": "Alpha", "version": "1.0", "status": "active"}, {"name": "Alpha", "version": "1.0", "status": "active"},
+        ]})
+        with self.assertRaises(RepositoryError):
+            ingest(self.root, self.envelope(), account="alice")
+        held = self.run_ingest(self.envelope())
+        self.assertEqual(2, held.returncode, held.stdout)
+        self.assertIn("repository fault", held.stdout)
+
+        # The same for a missing moderation file, which is read for each record.
+        self.tearDown()
+        self.setUp()
+        (self.root / "bans.json").unlink()
+        self.assertEqual(2, self.run_ingest(self.envelope()).returncode)
+        self.assertFalse((self.root / "results/raw").exists(), "nothing is kept from a held batch")
+
+        # An envelope-level fault of the contributor's own is still a refusal.
+        self.tearDown()
+        self.setUp()
+        refused = self.run_ingest({**self.envelope(), "clientId": "someone-else"})
+        self.assertEqual(1, refused.returncode, refused.stdout)
+
+    def testArch_ingest_workflow_holds_an_issue_open_on_a_repository_fault(self) -> None:
+        workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
+        loop = workflow[workflow.index("status=0"):workflow.index("done < .inbox/issues")]
+        held = loop[loop.index('elif [ "$status" -eq 1 ]'):]
+        self.assertIn("held-issues", held)
+        self.assertLess(held.index("held-issues"), held.index("continue"), "a held issue gets no comment and is not closed")
+        self.assertIn("exit 1", workflow[workflow.index("Publish durable receipts"):], "a held issue fails the run visibly")
+
+    def testArch_ingest_workflow_labels_a_result_issue_the_contributor_could_not_label(self) -> None:
+        # The programs open the issue as the contributor, who cannot set a label; without this step no result is read.
+        workflow = (ROOT / ".github/workflows/ingest.yml").read_text(encoding="utf-8")
+        self.assertIn("types: [opened, labeled]", workflow)
+        self.assertIn("startsWith(github.event.issue.title, '[result]')", workflow)
+        self.assertIn("--add-label result-submission", workflow)
+        self.assertLess(workflow.index("--add-label result-submission"), workflow.index("Stage labelled issue inbox"))
+
+    def testRDA002_IntegrationNegative_a_completion_time_in_another_form_rejects_only_its_record(self) -> None:
+        envelope = self.envelope()
+        odd = self.envelope(battle_id="a290f1ee-6c54-4b01-90e6-d701748f0851")["results"][0]
+        odd["completedAt"] = "20260802T120000Z"
+        envelope["results"].append(odd)
+        outcomes = ingest(self.root, envelope, account="alice")
+        self.assertTrue(outcomes[0].accepted)
+        self.assertIsNone(outcomes[1].accepted)
+        self.assertIn("YYYY-MM-DD", outcomes[1].error)
 
     def testRDA002_IntegrationNegative_rejects_each_documented_structural_violation(self) -> None:
         invalid_records = []
@@ -296,6 +356,73 @@ class RumbleDataTests(unittest.TestCase):
         with self.assertRaisesRegex(ValidationError, "unknown or inactive team member"):
             ingest(self.root, self.envelope(), account="alice")
 
+    def use_duel_and_melee_engine(self) -> None:
+        self.write("engine.json", {"schemaVersion": 1, "behaviorVersion": 1, "gameTypes": {
+            "1v1": {"rounds": 35, "battlefield": [800, 600], "participants": 2},
+            "melee": {"rounds": 35, "battlefield": [800, 600], "participants": 2},
+        }})
+
+    def catalog_with_game_types(self, **declared: list[str]) -> list[dict]:
+        catalog = json.loads((self.root / "catalog.json").read_text(encoding="utf-8"))["bots"]
+        for entry in catalog:
+            if entry["name"] in declared:
+                entry["gameTypes"] = declared[entry["name"]]
+        self.write("catalog.json", {"schemaVersion": 1, "bots": catalog})
+        return catalog
+
+    def testRDA005_IntegrationPositive_declared_game_types_scope_leaderboards_and_advice(self) -> None:
+        self.use_duel_and_melee_engine()
+        catalog = self.catalog_with_game_types(Alpha=["1v1", "melee", "twinduel"], Charlie=["1v1"])
+
+        _, _, duel_needed = aggregate_game_type([], catalog, "1v1", behavior_version=1)
+        melee_board, _, melee_needed = aggregate_game_type([], catalog, "melee", behavior_version=1)
+
+        self.assertEqual({"Alpha 1.0", "Bravo 1.0", "Charlie 1.0"}, {bot for pair in duel_needed["priorityPairs"] for bot in pair["bots"]})
+        # Charlie declares only 1v1; Bravo declares nothing and so plays every individual game type.
+        self.assertEqual({"Alpha 1.0", "Bravo 1.0"}, {bot for pair in melee_needed["priorityPairs"] for bot in pair["bots"]})
+        self.assertEqual(["Alpha 1.0", "Bravo 1.0"], sorted(entry["bot"] for entry in melee_board["entries"]))
+
+    def testRDA005_IntegrationNegative_rejects_a_bot_that_does_not_declare_the_game_type(self) -> None:
+        self.use_duel_and_melee_engine()
+        self.catalog_with_game_types(Bravo=["1v1"])
+        duel = self.envelope()["results"][0]
+        melee = self.envelope(battle_id="a290f1ee-6c54-4b01-90e6-d701748f0851")["results"][0] | {"gameType": "melee"}
+
+        outcomes = ingest(self.root, {**self.envelope(), "results": [duel, melee]}, account="alice")
+
+        self.assertIsNotNone(outcomes[0].accepted)
+        self.assertIsNone(outcomes[1].accepted)
+        self.assertIn("catalog identity `Bravo 1.0` does not declare `melee`", outcomes[1].error)
+
+    def testRDA005_IntegrationPositive_stored_facts_outside_a_bots_game_types_no_longer_rank(self) -> None:
+        self.use_duel_and_melee_engine()
+        melee = self.envelope()["results"][0] | {"gameType": "melee"}
+        self.assertIsNotNone(ingest(self.root, {**self.envelope(), "results": [melee]}, account="alice")[0].accepted)
+
+        self.catalog_with_game_types(Bravo=["1v1"])  # the bot narrows its game types after the fact was accepted
+        aggregate(self.root)
+
+        board = json.loads((self.root / "leaderboard/melee.json").read_text(encoding="utf-8"))
+        self.assertNotIn("Bravo", [entry["name"] for entry in board["entries"]])
+        self.assertEqual(0, sum(entry["battles"] for entry in board["entries"]))
+
+    def testUnitNegative_catalog_game_types_must_be_a_list_of_names(self) -> None:
+        for value in ("melee", [], [""], [1]):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, "gameTypes"):
+                normalized_catalog_bots([{"name": "Alpha", "version": "1.0", "status": "active", "gameTypes": value}])
+
+    def testRBC004_IntegrationNegative_catalog_sync_rejects_team_member_without_twinduel(self) -> None:
+        team = {"name": "Alpha Team", "version": "1.0", "status": "active", "teamMembers": ["Alpha 1.0", "Bravo 1.0"], "gameTypes": ["twinduel"]}
+        bravo = {"name": "Bravo", "version": "1.0", "status": "active"}
+        for alpha_types, accepted in ((["1v1", "twinduel"], True), (["1v1", "melee"], False)):
+            alpha = {"name": "Alpha", "version": "1.0", "status": "active", "gameTypes": alpha_types}
+            with self.subTest(alpha_types=alpha_types):
+                if accepted:
+                    self.assertEqual(3, len(normalized_catalog_bots([alpha, bravo, team])))
+                else:
+                    with self.assertRaisesRegex(ValueError, "team member `Alpha 1.0` does not declare `twinduel`"):
+                        normalized_catalog_bots([alpha, bravo, team])
+
     def testRBC004_IntegrationNegative_teams_sharing_a_member_are_never_advised(self) -> None:
         catalog = json.loads((self.root / "catalog.json").read_text(encoding="utf-8"))["bots"]
         catalog.extend([
@@ -368,6 +495,25 @@ class RumbleDataTests(unittest.TestCase):
         self.assertIn("${entriesPrefix}/bots/", script)
         self.assertIn("data-sort", page)
         self.assertIn("renderEntries", script)
+        self.assertNotIn("innerHTML", script, "catalog names are shown as text, never as HTML")
+
+    def testRDA004_IntegrationPositive_a_bot_detail_holds_every_game_type_it_is_ranked_in(self) -> None:
+        self.write("engine.json", {"schemaVersion": 1, "behaviorVersion": 1, "gameTypes": {
+            "1v1": {"rounds": 35, "battlefield": [800, 600], "participants": 2},
+            "melee": {"rounds": 35, "battlefield": [1000, 1000], "participants": 3},
+        }})
+        ingest(self.root, self.envelope(), account="alice")
+        aggregate(self.root)
+        for folder in ("leaderboard/bots", "site/data/bots"):
+            detail = json.loads((self.root / folder / "Alpha-1.0.json").read_text(encoding="utf-8"))
+            self.assertEqual(2, detail["schemaVersion"])
+            self.assertEqual(["1v1", "melee"], sorted(detail["gameTypes"]))
+            self.assertEqual(1, detail["gameTypes"]["1v1"]["entry"]["battles"], "the 1v1 result is not overwritten by melee")
+            self.assertEqual(0, detail["gameTypes"]["melee"]["entry"]["battles"])
+
+    def testArch_result_form_warns_never_to_paste_a_secret(self) -> None:
+        form = (ROOT / ".github/ISSUE_TEMPLATE/result-submission.yml").read_text(encoding="utf-8")
+        self.assertIn("Never paste a GitHub token, a sign-in code, the `signin.bin` file or any other secret here.", form)
 
     def testRDA006_IntegrationPositive_aps_weights_each_distinct_pairing_equally(self) -> None:
         catalog = json.loads((self.root / "catalog.json").read_text(encoding="utf-8"))["bots"]

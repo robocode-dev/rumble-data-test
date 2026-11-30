@@ -1,16 +1,22 @@
 {
-  "entry": {
-    "aps": 9.7101,
-    "battles": 13,
-    "bot": "OrbitVector 1.0.0",
-    "epoch": 2,
-    "name": "OrbitVector",
-    "owner": "flemming-n-larsen",
-    "pairings": 1,
-    "platform": "Python",
-    "version": "1.0.0"
+  "bot": "OrbitVector 1.0.0",
+  "gameTypes": {
+    "twinduel": {
+      "entry": {
+        "aps": 9.7101,
+        "battles": 13,
+        "bot": "OrbitVector 1.0.0",
+        "epoch": 2,
+        "name": "OrbitVector",
+        "owner": "flemming-n-larsen",
+        "pairings": 1,
+        "platform": "Python",
+        "version": "1.0.0"
+      },
+      "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e"
+    }
   },
-  "gameType": "twinduel",
-  "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e",
-  "schemaVersion": 1
+  "name": "OrbitVector",
+  "schemaVersion": 2,
+  "version": "1.0.0"
 }
