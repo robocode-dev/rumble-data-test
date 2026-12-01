@@ -22,8 +22,8 @@
         "Corners 1.0.0",
         "SpinBot 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -586,7 +586,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "f90687aa22e522ab57525a13371256fdf4c97dc6a581a84678eec118973fc0ff",
+  "projectionId": "7c000cc2438b31415f7b941d104d83e4b69ca4d34ec99b13a03bd85839869ffa",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

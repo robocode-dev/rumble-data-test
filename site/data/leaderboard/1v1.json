@@ -13,6 +13,17 @@
       "version": "0.2.0"
     },
     {
+      "aps": 94.4072,
+      "battles": 1,
+      "bot": "SpinBot 1.0.0",
+      "epoch": 2,
+      "name": "SpinBot",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
       "aps": 92.8332,
       "battles": 2,
       "bot": "TrackFire 1.0.0",
@@ -79,17 +90,6 @@
       "version": "1.0.0"
     },
     {
-      "aps": 33.9915,
-      "battles": 40,
-      "bot": "Corners 1.0.0",
-      "epoch": 2,
-      "name": "Corners",
-      "owner": "flemming-n-larsen",
-      "pairings": 8,
-      "platform": "JVM",
-      "version": "1.0.0"
-    },
-    {
       "aps": 31.454,
       "battles": 4,
       "bot": "Vector 1.0.0",
@@ -101,6 +101,17 @@
       "version": "1.0.0"
     },
     {
+      "aps": 30.8361,
+      "battles": 41,
+      "bot": "Corners 1.0.0",
+      "epoch": 2,
+      "name": "Corners",
+      "owner": "flemming-n-larsen",
+      "pairings": 9,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
       "aps": 16.0699,
       "battles": 11,
       "bot": "Orbit 1.0.0",
@@ -109,17 +120,6 @@
       "owner": "flemming-n-larsen",
       "pairings": 4,
       "platform": "Python",
-      "version": "1.0.0"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "SpinBot 1.0.0",
-      "epoch": 2,
-      "name": "SpinBot",
-      "owner": "flemming-n-larsen",
-      "pairings": 0,
-      "platform": "JVM",
       "version": "1.0.0"
     },
     {
@@ -146,6 +146,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "f90687aa22e522ab57525a13371256fdf4c97dc6a581a84678eec118973fc0ff",
+  "projectionId": "7c000cc2438b31415f7b941d104d83e4b69ca4d34ec99b13a03bd85839869ffa",
   "schemaVersion": 1
 }
