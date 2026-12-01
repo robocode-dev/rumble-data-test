@@ -1,0 +1,36 @@
+{
+  "bot": "SpinBot 1.0.0",
+  "gameTypes": {
+    "1v1": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "SpinBot 1.0.0",
+        "epoch": 2,
+        "name": "SpinBot",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a"
+    },
+    "melee": {
+      "entry": {
+        "aps": 0.0,
+        "battles": 0,
+        "bot": "SpinBot 1.0.0",
+        "epoch": 2,
+        "name": "SpinBot",
+        "owner": "flemming-n-larsen",
+        "pairings": 0,
+        "platform": "JVM",
+        "version": "1.0.0"
+      },
+      "projectionId": "ac94dcb8e74fc0b01083c21fb327f64437c19a02fa83c0aa2356a308f0eaa6cd"
+    }
+  },
+  "name": "SpinBot",
+  "schemaVersion": 2,
+  "version": "1.0.0"
+}

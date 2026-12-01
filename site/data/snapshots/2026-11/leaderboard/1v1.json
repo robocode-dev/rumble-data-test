@@ -1,0 +1,151 @@
+{
+  "behaviorVersion": 2,
+  "entries": [
+    {
+      "aps": 98.0517,
+      "battles": 8,
+      "bot": "Retcon 0.2.0",
+      "epoch": 2,
+      "name": "Retcon",
+      "owner": "flemming-n-larsen",
+      "pairings": 2,
+      "platform": "JVM",
+      "version": "0.2.0"
+    },
+    {
+      "aps": 92.8332,
+      "battles": 2,
+      "bot": "TrackFire 1.0.0",
+      "epoch": 2,
+      "name": "TrackFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 76.2673,
+      "battles": 7,
+      "bot": "Crazy 1.0.0",
+      "epoch": 2,
+      "name": "Crazy",
+      "owner": "flemming-n-larsen",
+      "pairings": 2,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 75.8128,
+      "battles": 6,
+      "bot": "RamFire 1.0.0",
+      "epoch": 2,
+      "name": "RamFire",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 72.0662,
+      "battles": 8,
+      "bot": "Fire 1.0.0",
+      "epoch": 2,
+      "name": "Fire",
+      "owner": "flemming-n-larsen",
+      "pairings": 3,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 71.5841,
+      "battles": 4,
+      "bot": "RumbleTestScout 1.0.2",
+      "epoch": 2,
+      "name": "RumbleTestScout",
+      "owner": "robocode-rumble-test",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.2"
+    },
+    {
+      "aps": 63.7853,
+      "battles": 3,
+      "bot": "RumbleOnboardingScout 1.0.0",
+      "epoch": 2,
+      "name": "RumbleOnboardingScout",
+      "owner": "robocode-rumble-test",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 34.0633,
+      "battles": 39,
+      "bot": "Corners 1.0.0",
+      "epoch": 2,
+      "name": "Corners",
+      "owner": "flemming-n-larsen",
+      "pairings": 8,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 31.454,
+      "battles": 4,
+      "bot": "Vector 1.0.0",
+      "epoch": 2,
+      "name": "Vector",
+      "owner": "flemming-n-larsen",
+      "pairings": 3,
+      "platform": "Python",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 16.0699,
+      "battles": 11,
+      "bot": "Orbit 1.0.0",
+      "epoch": 2,
+      "name": "Orbit",
+      "owner": "flemming-n-larsen",
+      "pairings": 4,
+      "platform": "Python",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "SpinBot 1.0.0",
+      "epoch": 2,
+      "name": "SpinBot",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Target 1.0.1",
+      "epoch": 2,
+      "name": "Target",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.1"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "Walls 1.0.0",
+      "epoch": 2,
+      "name": "Walls",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "1.0.0"
+    }
+  ],
+  "gameType": "1v1",
+  "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a",
+  "schemaVersion": 1
+}
