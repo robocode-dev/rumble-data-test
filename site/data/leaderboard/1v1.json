@@ -68,8 +68,8 @@
       "version": "1.0.2"
     },
     {
-      "aps": 63.7853,
-      "battles": 3,
+      "aps": 64.3596,
+      "battles": 4,
       "bot": "RumbleOnboardingScout 1.0.0",
       "epoch": 2,
       "name": "RumbleOnboardingScout",
@@ -79,8 +79,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 34.0633,
-      "battles": 39,
+      "aps": 33.9915,
+      "battles": 40,
       "bot": "Corners 1.0.0",
       "epoch": 2,
       "name": "Corners",
@@ -146,6 +146,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a",
+  "projectionId": "f90687aa22e522ab57525a13371256fdf4c97dc6a581a84678eec118973fc0ff",
   "schemaVersion": 1
 }

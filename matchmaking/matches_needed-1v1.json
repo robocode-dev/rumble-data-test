@@ -6,7 +6,7 @@
         "Corners 1.0.0",
         "RumbleOnboardingScout 1.0.0"
       ],
-      "have": 3,
+      "have": 4,
       "reason": "under-sampled"
     },
     {
@@ -586,7 +586,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "e2c8201ee7e2e8967835d7ec2f7184492c4ac9722cbf25f321014373200b329a",
+  "projectionId": "f90687aa22e522ab57525a13371256fdf4c97dc6a581a84678eec118973fc0ff",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }
