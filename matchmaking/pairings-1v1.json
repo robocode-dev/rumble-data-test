@@ -37,7 +37,7 @@
       ]
     },
     {
-      "battles": 4,
+      "battles": 5,
       "bots": [
         "Corners 1.0.0",
         "RumbleOnboardingScout 1.0.0"
@@ -107,6 +107,6 @@
       ]
     }
   ],
-  "projectionId": "300c8c2f2dc9b09d55efde448452c2d65af5f91e19f38faf5e3930963671f207",
+  "projectionId": "0b4647e4b4e5a295bd6c790bc8257cc14ba39416fa39da647880aebb37a28626",
   "schemaVersion": 1
 }
