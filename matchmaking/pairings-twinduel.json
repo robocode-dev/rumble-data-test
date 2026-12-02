@@ -2,13 +2,13 @@
   "gameType": "twinduel",
   "pairings": [
     {
-      "battles": 13,
+      "battles": 14,
       "bots": [
         "CornersCrazy 1.0.0",
         "OrbitVector 1.0.0"
       ]
     }
   ],
-  "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e",
+  "projectionId": "db92b7c02f739bc4c460973efdd708e7701cfdc534a5530fdb2962719eb2d83a",
   "schemaVersion": 1
 }

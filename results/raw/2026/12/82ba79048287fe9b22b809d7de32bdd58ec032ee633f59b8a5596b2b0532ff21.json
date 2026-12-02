@@ -1,0 +1,51 @@
+{
+  "arenaHeight": 800,
+  "arenaWidth": 800,
+  "battleId": "ad06a80a-6b6d-4db4-aef1-d271d483fdde",
+  "client": {
+    "id": "flemming-n-larsen-c4b67b7a",
+    "version": "1.5.0"
+  },
+  "completedAt": "2026-12-02T00:05:00.433812600Z",
+  "engine": {
+    "behaviorVersion": 2
+  },
+  "gameType": "twinduel",
+  "participants": [
+    {
+      "bulletDamage": 12550,
+      "bulletKillBonus": 905,
+      "firstPlaces": 73,
+      "isTeam": true,
+      "lastSurvivorBonus": 2640,
+      "name": "CornersCrazy",
+      "ramDamage": 286,
+      "ramKillBonus": 45,
+      "rank": 1,
+      "secondPlaces": 70,
+      "survival": 13950,
+      "thirdPlaces": 5,
+      "totalScore": 30376,
+      "version": "1.0.0"
+    },
+    {
+      "bulletDamage": 1929,
+      "bulletKillBonus": 34,
+      "firstPlaces": 2,
+      "isTeam": true,
+      "lastSurvivorBonus": 60,
+      "name": "OrbitVector",
+      "ramDamage": 892,
+      "ramKillBonus": 19,
+      "rank": 2,
+      "secondPlaces": 5,
+      "survival": 1050,
+      "thirdPlaces": 72,
+      "totalScore": 3984,
+      "version": "1.0.0"
+    }
+  ],
+  "payloadHash": "d856cf0946f170daa8c8e4754e1507cee5b0d4c9d5d4445983a9e3fd41975533",
+  "rounds": 75,
+  "submittedBy": "flemming-n-larsen"
+}

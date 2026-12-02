@@ -2,8 +2,8 @@
   "behaviorVersion": 2,
   "entries": [
     {
-      "aps": 90.2899,
-      "battles": 13,
+      "aps": 90.1553,
+      "battles": 14,
       "bot": "CornersCrazy 1.0.0",
       "epoch": 2,
       "name": "CornersCrazy",
@@ -13,8 +13,8 @@
       "version": "1.0.0"
     },
     {
-      "aps": 9.7101,
-      "battles": 13,
+      "aps": 9.8447,
+      "battles": 14,
       "bot": "OrbitVector 1.0.0",
       "epoch": 2,
       "name": "OrbitVector",
@@ -36,6 +36,6 @@
     }
   ],
   "gameType": "twinduel",
-  "projectionId": "5e9af753f64903a56e7f22b6e31462a02b32ca160bd5ce2c25e47f63c9d8607e",
+  "projectionId": "db92b7c02f739bc4c460973efdd708e7701cfdc534a5530fdb2962719eb2d83a",
   "schemaVersion": 1
 }
