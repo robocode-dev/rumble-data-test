@@ -3,8 +3,8 @@
   "gameTypes": {
     "twinduel": {
       "entry": {
-        "aps": 9.8447,
-        "battles": 14,
+        "aps": 9.8937,
+        "battles": 15,
         "bot": "OrbitVector 1.0.0",
         "epoch": 2,
         "name": "OrbitVector",
@@ -13,7 +13,7 @@
         "platform": "Python",
         "version": "1.0.0"
       },
-      "projectionId": "db92b7c02f739bc4c460973efdd708e7701cfdc534a5530fdb2962719eb2d83a"
+      "projectionId": "0dfdd2935d342a6d5c92f626a673a8fea3a1acda5a8bbc6787d21a82cefe127f"
     }
   },
   "name": "OrbitVector",
