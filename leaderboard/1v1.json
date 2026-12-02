@@ -90,6 +90,17 @@
       "version": "1.0.0"
     },
     {
+      "aps": 37.7525,
+      "battles": 42,
+      "bot": "Corners 1.0.0",
+      "epoch": 2,
+      "name": "Corners",
+      "owner": "flemming-n-larsen",
+      "pairings": 10,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
       "aps": 31.454,
       "battles": 4,
       "bot": "Vector 1.0.0",
@@ -98,17 +109,6 @@
       "owner": "flemming-n-larsen",
       "pairings": 3,
       "platform": "Python",
-      "version": "1.0.0"
-    },
-    {
-      "aps": 30.8361,
-      "battles": 41,
-      "bot": "Corners 1.0.0",
-      "epoch": 2,
-      "name": "Corners",
-      "owner": "flemming-n-larsen",
-      "pairings": 9,
-      "platform": "JVM",
       "version": "1.0.0"
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "aps": 0.0,
-      "battles": 0,
+      "battles": 1,
       "bot": "Target 1.0.1",
       "epoch": 2,
       "name": "Target",
       "owner": "flemming-n-larsen",
-      "pairings": 0,
+      "pairings": 1,
       "platform": "JVM",
       "version": "1.0.1"
     },
@@ -146,6 +146,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "7c000cc2438b31415f7b941d104d83e4b69ca4d34ec99b13a03bd85839869ffa",
+  "projectionId": "bb37b72cc675dde7c150411238e79008efca8e97c14aa22c0e6f7ce8b7248d33",
   "schemaVersion": 1
 }

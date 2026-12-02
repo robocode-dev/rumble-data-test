@@ -30,8 +30,8 @@
         "Corners 1.0.0",
         "Target 1.0.1"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -586,7 +586,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "7c000cc2438b31415f7b941d104d83e4b69ca4d34ec99b13a03bd85839869ffa",
+  "projectionId": "bb37b72cc675dde7c150411238e79008efca8e97c14aa22c0e6f7ce8b7248d33",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }
