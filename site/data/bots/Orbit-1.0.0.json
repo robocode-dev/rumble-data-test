@@ -4,16 +4,16 @@
     "1v1": {
       "entry": {
         "aps": 0.0,
-        "battles": 0,
+        "battles": 1,
         "bot": "Orbit 1.0.0",
         "epoch": 4,
         "name": "Orbit",
         "owner": "flemming-n-larsen",
-        "pairings": 0,
+        "pairings": 1,
         "platform": "Python",
         "version": "1.0.0"
       },
-      "projectionId": "3bd949aeead0e1503a9f3616cc9d3aa719cacdb4c4df55b2e7c9f435084f97ad"
+      "projectionId": "560b009f45522f53889e1c995ee953a43526fd7d015c7394b052b4dfd8f6fd2b"
     },
     "melee": {
       "entry": {

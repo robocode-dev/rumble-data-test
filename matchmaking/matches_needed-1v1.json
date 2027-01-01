@@ -22,8 +22,8 @@
         "Corners 1.0.0",
         "Orbit 1.0.0"
       ],
-      "have": 0,
-      "reason": "new-bot"
+      "have": 1,
+      "reason": "under-sampled"
     },
     {
       "bots": [
@@ -626,7 +626,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "3bd949aeead0e1503a9f3616cc9d3aa719cacdb4c4df55b2e7c9f435084f97ad",
+  "projectionId": "560b009f45522f53889e1c995ee953a43526fd7d015c7394b052b4dfd8f6fd2b",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }
