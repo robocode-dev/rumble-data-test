@@ -13,13 +13,24 @@
       "version": "1.0.0"
     },
     {
-      "aps": 53.9558,
-      "battles": 2,
+      "aps": 59.0501,
+      "battles": 1,
+      "bot": "Fire 1.0.0",
+      "epoch": 4,
+      "name": "Fire",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 49.6205,
+      "battles": 3,
       "bot": "Corners 1.0.0",
       "epoch": 4,
       "name": "Corners",
       "owner": "flemming-n-larsen",
-      "pairings": 2,
+      "pairings": 3,
       "platform": "JVM",
       "version": "1.0.0"
     },
@@ -29,17 +40,6 @@
       "bot": "Crazy 1.0.0",
       "epoch": 4,
       "name": "Crazy",
-      "owner": "flemming-n-larsen",
-      "pairings": 0,
-      "platform": "JVM",
-      "version": "1.0.0"
-    },
-    {
-      "aps": 0.0,
-      "battles": 0,
-      "bot": "Fire 1.0.0",
-      "epoch": 4,
-      "name": "Fire",
       "owner": "flemming-n-larsen",
       "pairings": 0,
       "platform": "JVM",
@@ -146,6 +146,6 @@
     }
   ],
   "gameType": "1v1",
-  "projectionId": "1c44703031b81e7cbfc4a1b3f8aaf9c2aad688f7068f8754e8292540909029b6",
+  "projectionId": "dd7261c957d8f958d812fbbb00749f248b7b278b2b4bf54d28fc3a87c1df7467",
   "schemaVersion": 1
 }
