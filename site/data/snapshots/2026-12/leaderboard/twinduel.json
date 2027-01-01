@@ -1,0 +1,41 @@
+{
+  "behaviorVersion": 2,
+  "entries": [
+    {
+      "aps": 90.1063,
+      "battles": 15,
+      "bot": "CornersCrazy 1.0.0",
+      "epoch": 2,
+      "name": "CornersCrazy",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "JVM",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 9.8937,
+      "battles": 15,
+      "bot": "OrbitVector 1.0.0",
+      "epoch": 2,
+      "name": "OrbitVector",
+      "owner": "flemming-n-larsen",
+      "pairings": 1,
+      "platform": "Python",
+      "version": "1.0.0"
+    },
+    {
+      "aps": 0.0,
+      "battles": 0,
+      "bot": "RetconTwins 0.2.0",
+      "epoch": 2,
+      "name": "RetconTwins",
+      "owner": "flemming-n-larsen",
+      "pairings": 0,
+      "platform": "JVM",
+      "version": "0.2.0"
+    }
+  ],
+  "gameType": "twinduel",
+  "projectionId": "0dfdd2935d342a6d5c92f626a673a8fea3a1acda5a8bbc6787d21a82cefe127f",
+  "schemaVersion": 1
+}

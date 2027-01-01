@@ -1,6 +1,6 @@
 {
   "currentDataHash": "5a6fdae7bb43637a2da28b3f408a185b02ba1d64386e7e8bd592d0498473cda5",
-  "currentMonth": "2026-12",
+  "currentMonth": "2027-01",
   "lastUpdatedAt": "2026-12-02T15:35:25Z",
   "schemaVersion": 1,
   "snapshots": [
@@ -18,6 +18,11 @@
       "month": "2026-11",
       "path": "data/snapshots/2026-11",
       "updatedAt": "2026-11-30T23:42:23Z"
+    },
+    {
+      "month": "2026-12",
+      "path": "data/snapshots/2026-12",
+      "updatedAt": "2026-12-02T15:35:25Z"
     }
   ]
 }
