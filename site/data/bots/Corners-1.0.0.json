@@ -3,17 +3,17 @@
   "gameTypes": {
     "1v1": {
       "entry": {
-        "aps": 100.0,
-        "battles": 1,
+        "aps": 53.9558,
+        "battles": 2,
         "bot": "Corners 1.0.0",
         "epoch": 4,
         "name": "Corners",
         "owner": "flemming-n-larsen",
-        "pairings": 1,
+        "pairings": 2,
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "560b009f45522f53889e1c995ee953a43526fd7d015c7394b052b4dfd8f6fd2b"
+      "projectionId": "1c44703031b81e7cbfc4a1b3f8aaf9c2aad688f7068f8754e8292540909029b6"
     },
     "melee": {
       "entry": {
