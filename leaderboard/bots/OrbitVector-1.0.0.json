@@ -3,17 +3,17 @@
   "gameTypes": {
     "twinduel": {
       "entry": {
-        "aps": 9.8937,
-        "battles": 15,
+        "aps": 0.0,
+        "battles": 0,
         "bot": "OrbitVector 1.0.0",
-        "epoch": 2,
+        "epoch": 4,
         "name": "OrbitVector",
         "owner": "flemming-n-larsen",
-        "pairings": 1,
+        "pairings": 0,
         "platform": "Python",
         "version": "1.0.0"
       },
-      "projectionId": "0dfdd2935d342a6d5c92f626a673a8fea3a1acda5a8bbc6787d21a82cefe127f"
+      "projectionId": "f2eaad4e11e347a9f2b0f890a21719e3bca6a270211e1d3269dc5e25c79a73d1"
     }
   },
   "name": "OrbitVector",
