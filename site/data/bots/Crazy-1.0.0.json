@@ -13,7 +13,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "dd7261c957d8f958d812fbbb00749f248b7b278b2b4bf54d28fc3a87c1df7467"
+      "projectionId": "a05170cfad77b1555fd390e8814001287c4caf0e050a0e5bad7abfe7a88f5886"
     },
     "melee": {
       "entry": {
@@ -27,7 +27,7 @@
         "platform": "JVM",
         "version": "1.0.0"
       },
-      "projectionId": "b2afb87444187fd687e0091e915ad6cf8cf315d4300129a044778c3ba87d40d0"
+      "projectionId": "c07683d0da4495c54dad1726167dbd373f2662d8a9d5ec5bdfc1e8fa98f32c11"
     }
   },
   "name": "Crazy",

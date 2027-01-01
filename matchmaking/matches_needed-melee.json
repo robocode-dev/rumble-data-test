@@ -68,7 +68,7 @@
     {
       "bots": [
         "Corners 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -156,7 +156,7 @@
     {
       "bots": [
         "Crazy 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -236,7 +236,7 @@
     {
       "bots": [
         "Fire 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -308,7 +308,7 @@
     {
       "bots": [
         "Orbit 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -372,7 +372,7 @@
     {
       "bots": [
         "RamFire 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -428,7 +428,7 @@
     {
       "bots": [
         "Retcon 0.2.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -476,7 +476,7 @@
     {
       "bots": [
         "RumbleOnboardingScout 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -516,7 +516,7 @@
     {
       "bots": [
         "RumbleTestScout 1.0.2",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -548,7 +548,7 @@
     {
       "bots": [
         "SpinBot 1.0.0",
-        "Target 1.0.1"
+        "Target 1.0.2"
       ],
       "have": 0,
       "reason": "new-bot"
@@ -579,7 +579,7 @@
     },
     {
       "bots": [
-        "Target 1.0.1",
+        "Target 1.0.2",
         "TrackFire 1.0.0"
       ],
       "have": 0,
@@ -587,7 +587,7 @@
     },
     {
       "bots": [
-        "Target 1.0.1",
+        "Target 1.0.2",
         "Vector 1.0.0"
       ],
       "have": 0,
@@ -595,7 +595,7 @@
     },
     {
       "bots": [
-        "Target 1.0.1",
+        "Target 1.0.2",
         "Walls 1.0.0"
       ],
       "have": 0,
@@ -626,7 +626,7 @@
       "reason": "new-bot"
     }
   ],
-  "projectionId": "b2afb87444187fd687e0091e915ad6cf8cf315d4300129a044778c3ba87d40d0",
+  "projectionId": "c07683d0da4495c54dad1726167dbd373f2662d8a9d5ec5bdfc1e8fa98f32c11",
   "schemaVersion": 1,
   "targetSamplesPerPairing": 6
 }

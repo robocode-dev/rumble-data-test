@@ -44,6 +44,21 @@
       "version": "1.0.0"
     },
     {
+      "addedAt": "2026-11-29",
+      "authors": [
+        "Mathew Nelson",
+        "Flemming N. Larsen"
+      ],
+      "name": "Target",
+      "owner": "flemming-n-larsen",
+      "path": "bots/java/Target",
+      "platform": "JVM",
+      "sourceHash": "sha256:31ec3116271cceb8538ec2ab6ba8f502b03016bddd3658a6ce401a553d9e596d",
+      "status": "superseded",
+      "teamMembers": [],
+      "version": "1.0.1"
+    },
+    {
       "addedAt": "2026-09-04",
       "authors": [
         "Mathew Nelson",
@@ -226,7 +241,7 @@
       "version": "1.0.0"
     },
     {
-      "addedAt": "2026-11-29",
+      "addedAt": "2027-01-01",
       "authors": [
         "Mathew Nelson",
         "Flemming N. Larsen"
@@ -235,10 +250,10 @@
       "owner": "flemming-n-larsen",
       "path": "bots/java/Target",
       "platform": "JVM",
-      "sourceHash": "sha256:31ec3116271cceb8538ec2ab6ba8f502b03016bddd3658a6ce401a553d9e596d",
+      "sourceHash": "sha256:2dd433f8ad8b4f0db7361bbed5e6848df9cf18a0129fca2792cede20a8971cbd",
       "status": "active",
       "teamMembers": [],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "addedAt": "2026-09-15",
@@ -287,6 +302,6 @@
   ],
   "schemaVersion": 1,
   "source": "https://raw.githubusercontent.com/robocode-dev/rumble-bots-test/main/bots/index.json",
-  "sourceCommit": "67bfbbe684c2e0266556431eec8e8cf046524e8d",
-  "sourceGeneratedAt": "2026-11-29T15:27:20Z"
+  "sourceCommit": "a5f666d1eb0d192106acbeaa281948af01b91a57",
+  "sourceGeneratedAt": "2027-01-01T11:39:50Z"
 }
